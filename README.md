@@ -6,6 +6,8 @@ Crystal library for building AI agents with MCP (Model Context Protocol) support
 
 Add to your `shard.yml`:
 
+rekjlvnelrnverfv;
+
 ```yaml
 dependencies:
   agent_kit:
